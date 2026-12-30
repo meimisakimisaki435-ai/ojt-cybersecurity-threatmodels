@@ -1,0 +1,31 @@
+{
+  "version": "2.6.2",
+  "release_version": "1.0",
+  "released_at": "2026-12-30",
+  "summary": {
+    "title": "Career Coach Threat Model",
+    "owner": "Anushka Ghoderao",
+    "description": "This platform helps cybersecurity students manage their career profiles, track skills and projects, and receive AI-generated portfolio suggestions and learning roadmaps. It includes a core platform, AI intelligence layer, security layer, and cloud infrastructure.\n",
+    "id": 0
+  },
+  "detail": {
+    "configuration": {
+      "renderMarkdown": true
+    },
+    "contributors": [],
+    "diagrams": [
+      {
+        "id": 0,
+        "title": "System Architecture Diagram",
+        "diagramType": "STRIDE",
+        "placeholder": "New STRIDE diagram description",
+        "thumbnail": "./public/content/images/thumbnail.stride.jpg",
+        "version": "2.6.2",
+        "cells": []
+      }
+    ],
+    "diagramTop": 1,
+    "reviewer": "Aniket Dalvi",
+    "threatTop": 0
+  }
+}
